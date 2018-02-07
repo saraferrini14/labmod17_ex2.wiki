@@ -1,0 +1,92 @@
+esercitazione 2
+
+## **RIPIANO CAVO**
+
+Creo un cilindro composto da 12 sides e con 2 cap segments. !https://github.com/saraferrini14/labmod17_ex2/blob/master/img/ref/Screenshot%202018-02-06%2012.10.33.png!
+
+Con Modifiers/Edit poly/Edge cancello la faccia inferiore in modo che a figura diventi piana. !https://github.com/saraferrini14/labmod17_ex2/blob/master/img/ref/Screenshot%202018-02-06%2012.10.59.png! !https://github.com/saraferrini14/labmod17_ex2/blob/master/img/ref/Screenshot%202018-02-06%2012.11.08.png!
+
+Ruoto la figura di 15° per lavorare correttamente. !https://github.com/saraferrini14/labmod17_ex2/blob/master/img/ref/Screenshot%202018-02-06%2012.12.46.png!
+
+Con Edit poly/Polygon cancello 4 spicchi della figura. !https://github.com/saraferrini14/labmod17_ex2/blob/master/img/ref/Screenshot%202018-02-06%2012.13.36.png! !https://github.com/saraferrini14/labmod17_ex2/blob/master/img/ref/Screenshot%202018-02-06%2012.13.43.png!
+
+Con Edit poly/Vertices/Break rompo i vertice centrale in modo da poter spostare alcuni lati. !https://github.com/saraferrini14/labmod17_ex2/blob/master/img/ref/Screenshot%202018-02-06%2012.17.20.png!
+
+Attraverso il comando Move posiziono i vertici a formare un quadrato. !https://github.com/saraferrini14/labmod17_ex2/blob/master/img/ref/Screenshot%202018-02-06%2012.24.55.png!
+
+Allineo i vertici di un lato e con Move+shift allungo il lato fino a toccare il lato opposto.
+!https://github.com/saraferrini14/labmod17_ex2/blob/master/img/ref/Screenshot%202018-02-06%2012.26.30.png! !https://github.com/saraferrini14/labmod17_ex2/blob/master/img/ref/Screenshot%202018-02-06%2012.27.21.png!
+
+Con Edit poly/Edge/Connect connetto i lati per creare dei loop. !https://github.com/saraferrini14/labmod17_ex2/blob/master/img/ref/Screenshot%202018-02-06%2012.31.15.png!
+
+Seleziono i lati di perimetro del foro e con il comando Scale allargo il foro. !https://github.com/saraferrini14/labmod17_ex2/blob/master/img/ref/Screenshot%202018-02-06%2013.16.53.png!
+
+Con Modifiers/Shell do spessore alla figura che diventa tridimensionale e seleziono la faccia superiore con Modifiers/Edit poly/Polygon per aumentare lo spessore.  !https://github.com/saraferrini14/labmod17_ex2/blob/master/img/ref/Screenshot%202018-02-06%2012.46.15.png!
+
+Con Edit poly/Polygon seleziono e poi cancello le facce laterali per svincolare i lati dalle facce. !https://github.com/saraferrini14/labmod17_ex2/blob/master/img/ref/Screenshot%202018-02-06%2012.49.15.png!
+
+Seleziono un lato della figura e con Move+Shift creo una sorta di "offset" per formare i bordi del componente. !https://github.com/saraferrini14/labmod17_ex2/blob/master/img/ref/Screenshot%202018-02-06%2012.52.43.png!
+
+Cambiando le coordinate dei vertici allineo i lati. !https://github.com/saraferrini14/labmod17_ex2/blob/master/img/ref/Screenshot%202018-02-06%2012.57.58.png!
+
+Con Modifiers/Edit poly/Polygon seleziono i poligoni appena creati e con Move+Shift li copio più in basso. Seleziono Flip per avere all'esterno il giusto lato delle facce. !https://github.com/saraferrini14/labmod17_ex2/blob/master/img/ref/Screenshot%202018-02-06%2013.00.35.png!
+
+Con Modifiers/Edit poly/Edge/Bridge creo delle facce che colleghino la faccia inferiore con quella superiore. !https://github.com/saraferrini14/labmod17_ex2/blob/master/img/ref/Screenshot%202018-02-06%2015.20.19.png!
+
+Selezionando questa parte appena creata la sposto vero il basso in modo da far combaciare gli spigoli dei due elementi. !https://github.com/saraferrini14/labmod17_ex2/blob/master/img/ref/Screenshot%202018-02-06%2015.21.56.png!
+
+Con Modifiers/Edit poly/Edge seleziono i lati esterni e li allungo con Move. !https://github.com/saraferrini14/labmod17_ex2/blob/master/img/ref/Screenshot%202018-02-06%2015.26.04.png!
+
+Ai lati esterni che non devono arrotondarsi (soprattutto quelli che compongono il foro) sposto il Crease a 1. !https://github.com/saraferrini14/labmod17_ex2/blob/master/img/ref/Screenshot%202018-02-06%2015.31.42.png!
+
+Applico due Modifiers/Symmetry, una per l'asse x e una per l'asse y per completare tutto il componente. Fin'ora infatti ho lavorato solo su 1/4 della figura. !https://github.com/saraferrini14/labmod17_ex2/blob/master/img/ref/Screenshot%202018-02-06%2018.26.14.png!
+
+Applico Modifiers/Turbosmooth. !https://github.com/saraferrini14/labmod17_ex2/blob/master/img/ref/Screenshot%202018-02-06%2018.26.16.png!
+
+## **RIPIANO FONDO**
+Apro un nuovo file, File/Reference/XRef Objects/Tracks:Xref/Modifiers:Merge/selezione il file dell'elemento appena creato e così lo importo nel nuovo file. Facendo così ho l'elemento nel nuovo file e posso modificarlo per creare l'altro tipo di componente del mobile. 
+Con Modifiers/Edit poly/Polygon cancello la faccia più interna.
+Abbasso l'elemento che contiene il foro fino a portare sullo stesso piano le facce superiori. 
+!https://github.com/saraferrini14/labmod17_ex2/blob/master/img/ref/Screenshot%202018-02-06%2016.20.01.png!
+
+Seleziono le facce laterali dell'elemento con il foro e le estendo con Move fino a portarle all'estremo della figura. 
+Faccio la stessa cosa per l'altro lato. Elimino le facce laterali rimaste. !https://github.com/saraferrini14/labmod17_ex2/blob/master/img/ref/Screenshot%202018-02-06%2016.19.57.png!
+
+Con Modifiers/Edit poly/Edge/Bridge collego le facce che avevo eliminato prima. !https://github.com/saraferrini14/labmod17_ex2/blob/master/img/ref/Screenshot%202018-02-06%2016.39.52.png!
+
+Sposto il Crease a 1 per edge di spigolo. !https://github.com/saraferrini14/labmod17_ex2/blob/master/img/ref/Screenshot%202018-02-06%2016.42.42.png!
+
+Applico due Modifiers/Symmetry, una per l'asse x e una per l'asse y per completare tutto il componente. Fin'ora infatti ho lavorato solo su 1/4 della figura. Applico poi Modifiers/Turbosmooth. !https://github.com/saraferrini14/labmod17_ex2/blob/master/img/ref/Screenshot%202018-02-06%2016.44.55.png!
+
+## **VITE**
+
+**FILETTATURA**
+
+Ho creato una elica con Helix, importante è che i due raggi siano uguali. !https://github.com/saraferrini14/labmod17_ex2/blob/master/img/ref/Screenshot%202018-02-04%2013.11.19.png!
+
+Applico Modifiers/Extrude. Il valore di Amount è basso poiché la vite ha una filettatura abbastanza spessa. !https://github.com/saraferrini14/labmod17_ex2/blob/master/img/ref/Screenshot%202018-02-04%2013.13.07.png!
+
+Con Modifiers/Edit poly/Edge/Bridge unisco l'ultimo segmento con quello superiore. Faccio la stessa cosa sia all'inizio dell'elica sia alla fine. !https://github.com/saraferrini14/labmod17_ex2/blob/master/img/ref/Screenshot%202018-02-04%2013.14.08.png!
+
+Con Modifiers/Edit poly/Border/Bridge seleziono e collego il bordo più interno della spirale con l'altro superiore più esterno. Prima di questo faccio attenzione a deselezionare il bordo della faccia che ho creato precedentemente. !https://github.com/saraferrini14/labmod17_ex2/blob/master/img/ref/Screenshot%202018-02-04%2013.15.48.png!
+
+Con Modifiers/Edit poly/Element/Flip inverto le facce del cilindro che ho creato. !https://github.com/saraferrini14/labmod17_ex2/blob/master/img/ref/Screenshot%202018-02-04%2013.16.08.png!
+
+Con Modifiers/Edit poly/Polygon seleziono la "spirale intermedia", evitando gli ultimi due polygon (sia in cima che in fondo) e aggiungo Bevel per estrudere la spirale che poi diventa la filettatura, faccio attenzione a scegliere Local Normal. !https://github.com/saraferrini14/labmod17_ex2/blob/master/img/ref/Screenshot%202018-02-04%2013.17.28.png!
+
+Con Modifiers/Edit poly/Border seleziono il perimetro estremo e allineo i vertici con Align/Z. Faccio la stessa cosa anche all'estremo superiore. !https://github.com/saraferrini14/labmod17_ex2/blob/master/img/ref/Screenshot%202018-02-04%2013.18.26.png!
+
+Seleziono il Bordo e faccio Edit poly/Border/Cap per chiudere le estremità e poi allo stesso bordo sposto il Crease a 1. !https://github.com/saraferrini14/labmod17_ex2/blob/master/img/ref/Screenshot%202018-02-04%2013.19.31.png!
+
+**TESTA**
+
+Creo un cilindro di 20 Sides. 
+!https://github.com/saraferrini14/labmod17_ex2/blob/master/img/ref/Screenshot%202018-02-04%2012.31.08.png!
+
+Aggiungo Modifiers/Edit poly/Edge/Chamfer con cui posso smussare lo spigolo superiore. !https://github.com/saraferrini14/labmod17_ex2/blob/master/img/ref/Screenshot%202018-02-04%2012.37.06.png!
+
+Con Soft selection+Scale modifico i lati per renderli adattarli alla testa della vite. !https://github.com/saraferrini14/labmod17_ex2/blob/master/img/ref/Screenshot%202018-02-04%2012.39.45.png!
+
+Per la parte inferiore creo un Box a cui aggiungo dei loop per smussare l'angolo. !https://github.com/saraferrini14/labmod17_ex2/blob/master/img/ref/Screenshot%202018-02-04%2012.50.23.png!
+
+Con Modifiers/Edit poly/Attach collego i due elementi. Successivamente con lo stesso metodo unisco anche la filettatura. Applico poi Modifiers/Turbosmooth. !https://github.com/saraferrini14/labmod17_ex2/blob/master/img/ref/Screenshot%202018-02-04%2012.59.16.png!
